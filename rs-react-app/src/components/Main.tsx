@@ -31,6 +31,12 @@ export class Main extends React.Component {
         }
     }
 
+    componentDidMount(): void {
+        const term = localStorage.getItem('searchParams');
+        if (term) this.handleSearch(term);
+        else this.handleSearch;
+    }
+
     render(): React.ReactNode {
         return (
             <main>
